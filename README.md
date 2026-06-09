@@ -45,7 +45,11 @@ The comparison results indicate that K-Means achieved better clustering performa
 * Seaborn
 * Google Colab
 
-## Author
+## Contributors
 
-Surya Kamal
-Informatics Student - Universitas Singaperbangsa Karawang
+- Surya Kamal
+- Farid Noer Hakim
+- Rachelia Achmara
+- Riva Sestia Praba
+- Rolis Liu
+- Zaldy Seno Yudhanto
